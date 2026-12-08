@@ -311,20 +311,7 @@ contactForm.onsubmit = function (event) {
 
 
 // ==================================
-// 9 - CV BUTTON
-// ==================================
-
-let cvBtn = document.getElementById("cvBtn");
-
-cvBtn.onclick = function () {
-
-    alert("السيرة الذاتية ستكون متاحة قريباً");
-
-};
-
-
-// ==================================
-// 10 - PROFILE IMAGE
+// 9 - PROFILE IMAGE
 // ==================================
 
 let profileImage = document.getElementById("profileImage");
@@ -355,7 +342,7 @@ if (profileImage.complete && profileImage.naturalWidth > 0) {
 
 
 // ==================================
-// 11 - SCROLL ANIMATIONS
+// 10 - SCROLL ANIMATIONS
 // ==================================
 
 let animatedElements = document.querySelectorAll(
@@ -406,7 +393,7 @@ if ("IntersectionObserver" in window) {
 
 
 // ==================================
-// 12 - FOOTER YEAR
+// 11 - FOOTER YEAR
 // ==================================
 
 document.getElementById("year").textContent =
@@ -414,28 +401,7 @@ document.getElementById("year").textContent =
 
 
 // ==================================
-// 13 - SOCIAL LINKS
-// ==================================
-
-let emptySocialLinks = document.querySelectorAll(
-    ".social-placeholder"
-);
-
-emptySocialLinks.forEach(function (link) {
-
-    link.onclick = function (event) {
-
-        event.preventDefault();
-
-        alert("سيتم إضافة رابط الحساب قريباً");
-
-    };
-
-});
-
-
-// ==================================
-// 14 - HEADER SCROLL EFFECT
+// 12 - HEADER SCROLL EFFECT
 // ==================================
 
 let header = document.querySelector(".header");
